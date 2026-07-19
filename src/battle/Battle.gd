@@ -42,6 +42,16 @@ func _ready() -> void:
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bg)
 
+	# Fondo pintado de la Cueva de Cristal (320x180 escalado x2, pixel-perfect)
+	var bg_art := TextureRect.new()
+	bg_art.texture = load("res://assets/art/backgrounds/battle_cave.png")
+	bg_art.texture_filter = NEAREST
+	bg_art.stretch_mode = TextureRect.STRETCH_SCALE
+	bg_art.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	bg_art.set_anchors_preset(Control.PRESET_FULL_RECT)
+	bg_art.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(bg_art)
+
 	_sprite_holder = Control.new()
 	_sprite_holder.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_sprite_holder.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -90,7 +100,8 @@ func _build_combatants() -> void:
 		atlas.region = Rect2(1 * 16, 2 * 24, 16, 24)  # fila "left", frame idle
 		var ptr := _make_texture_rect(atlas)
 		ptr.scale = Vector2(3, 3)
-		ptr.position = Vector2(452, 60 + k * 58)
+		# formación en diagonal (estilo FFVI) para que no se solapen en vertical
+		ptr.position = Vector2(440 + k * 18, 56 + k * 60)
 		if not pb.is_alive():
 			ptr.modulate = Color(0.4, 0.4, 0.4, 0.6)
 		_sprite_holder.add_child(ptr)

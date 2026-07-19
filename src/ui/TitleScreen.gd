@@ -11,6 +11,16 @@ func _ready() -> void:
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bg)
 
+	# Fondo pintado (320x180 escalado x2, pixel-perfect)
+	var bg_art := TextureRect.new()
+	bg_art.texture = load("res://assets/art/backgrounds/title.png")
+	bg_art.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	bg_art.stretch_mode = TextureRect.STRETCH_SCALE
+	bg_art.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	bg_art.set_anchors_preset(Control.PRESET_FULL_RECT)
+	bg_art.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(bg_art)
+
 	var vb := VBoxContainer.new()
 	vb.set_anchors_preset(Control.PRESET_CENTER)
 	vb.alignment = BoxContainer.ALIGNMENT_CENTER
