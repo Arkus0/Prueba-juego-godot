@@ -1,0 +1,12 @@
+{
+  "fuego": {"name": "Fuego", "mp_cost": 4, "power": 22, "kind": "damage",
+            "element": "fuego", "target": "enemy"},
+  "hielo": {"name": "Hielo", "mp_cost": 4, "power": 22, "kind": "damage",
+            "element": "hielo", "target": "enemy"},
+  "rayo": {"name": "Rayo", "mp_cost": 6, "power": 32, "kind": "damage",
+           "element": "rayo", "target": "enemy"},
+  "cura": {"name": "Cura", "mp_cost": 5, "power": 34, "kind": "heal",
+           "element": "sagrado", "target": "ally"},
+  "curara": {"name": "Curara", "mp_cost": 12, "power": 30, "kind": "heal",
+             "element": "sagrado", "target": "all_allies"}
+}

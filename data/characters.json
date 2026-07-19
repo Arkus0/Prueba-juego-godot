@@ -1,0 +1,43 @@
+{
+  "kael": {
+    "name": "Kael",
+    "role": "Guerrero",
+    "sprite": "res://assets/art/characters/warrior.png",
+    "start_level": 1,
+    "base": {"max_hp": 95, "max_mp": 8, "strength": 15, "defense": 11,
+             "magic": 4, "mdef": 6, "speed": 9},
+    "growth": {"max_hp": 13, "max_mp": 1, "strength": 3, "defense": 2,
+               "magic": 1, "mdef": 1, "speed": 1},
+    "learnset": []
+  },
+  "lyra": {
+    "name": "Lyra",
+    "role": "Maga",
+    "sprite": "res://assets/art/characters/mage.png",
+    "start_level": 1,
+    "base": {"max_hp": 58, "max_mp": 34, "strength": 6, "defense": 6,
+             "magic": 16, "mdef": 13, "speed": 11},
+    "growth": {"max_hp": 8, "max_mp": 5, "strength": 1, "defense": 1,
+               "magic": 3, "mdef": 2, "speed": 1},
+    "learnset": [
+      {"level": 1, "spell": "fuego"},
+      {"level": 1, "spell": "cura"},
+      {"level": 2, "spell": "hielo"},
+      {"level": 3, "spell": "rayo"},
+      {"level": 4, "spell": "curara"}
+    ]
+  },
+  "boro": {
+    "name": "Boro",
+    "role": "Monje",
+    "sprite": "res://assets/art/characters/monk.png",
+    "start_level": 1,
+    "base": {"max_hp": 78, "max_mp": 14, "strength": 13, "defense": 9,
+             "magic": 6, "mdef": 8, "speed": 13},
+    "growth": {"max_hp": 11, "max_mp": 2, "strength": 3, "defense": 2,
+               "magic": 1, "mdef": 1, "speed": 2},
+    "learnset": [
+      {"level": 2, "spell": "cura"}
+    ]
+  }
+}

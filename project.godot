@@ -1,0 +1,32 @@
+; Engine configuration file.
+; Cristales de Aether — JRPG estilo Final Fantasy VI (Godot 4.6)
+
+config_version=5
+
+[application]
+
+config/name="Cristales de Aether"
+config/description="Vertical slice de un JRPG con combate ATB estilo Final Fantasy VI."
+run/main_scene="res://scenes/Title.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[autoload]
+
+GameData="*res://src/autoload/GameData.gd"
+GameState="*res://src/autoload/GameState.gd"
+SceneManager="*res://src/autoload/SceneManager.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0

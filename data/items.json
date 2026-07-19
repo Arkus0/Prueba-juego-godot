@@ -1,0 +1,10 @@
+{
+  "pocion": {"name": "Pocion", "desc": "Restaura 60 PV a un aliado.",
+             "effect": "heal_hp", "power": 60, "target": "ally"},
+  "eter": {"name": "Eter", "desc": "Restaura 30 PM a un aliado.",
+           "effect": "heal_mp", "power": 30, "target": "ally"},
+  "bomba": {"name": "Bomba", "desc": "Inflige 45 de dano de fuego a un enemigo.",
+            "effect": "damage", "power": 45, "target": "enemy"},
+  "fenix": {"name": "Pluma Fenix", "desc": "Revive a un aliado con la mitad de PV.",
+            "effect": "revive", "power": 0, "target": "ally_dead"}
+}

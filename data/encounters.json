@@ -1,0 +1,11 @@
+{
+  "groups": {
+    "slime1": ["slime"],
+    "slime2": ["slime", "slime"],
+    "bat1": ["bat"],
+    "mixed": ["bat", "slime"],
+    "skel": ["skeleton"],
+    "skel_slime": ["skeleton", "slime"],
+    "boss": ["crystal_guardian"]
+  }
+}

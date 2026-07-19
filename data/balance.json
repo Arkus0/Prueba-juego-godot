@@ -1,0 +1,17 @@
+{
+  "atb_max": 100.0,
+  "atb_speed": 2.6,
+  "phys_atk_mult": 2.0,
+  "phys_def_mult": 1.0,
+  "mag_mult": 1.6,
+  "mag_def_mult": 1.0,
+  "heal_mult": 1.5,
+  "variance": 0.12,
+  "defend_reduction": 0.5,
+  "flee_base": 0.5,
+  "crit_chance": 0.08,
+  "crit_mult": 1.8,
+  "exp_curve_base": 20.0,
+  "exp_curve_pow": 1.6,
+  "levelup_heal_ratio": 0.35
+}
